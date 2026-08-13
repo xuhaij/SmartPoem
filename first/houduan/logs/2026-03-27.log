@@ -1,0 +1,86 @@
+2026-03-27 15:00:20,591 - routes.ai_routes - INFO - 请求: POST /api/ai/generate
+2026-03-27 15:00:20,592 - routes.ai_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:00:20,593 - routes.ai_routes - INFO - 请求体: {'poet': '杜甫', 'theme': '山水', 'form': '七言绝句', 'keywords': ['月']}
+2026-03-27 15:00:25,141 - routes.ai_routes - INFO - 响应状态码: 200
+2026-03-27 15:00:25,142 - routes.ai_routes - INFO - 响应体: {'success': True, 'poem': '山隐斜阳月半轮，\n水接天边雾气新。\n夜静松涛声似海，\n诗心一醉梦乾坤。', 'style_reference': {'poet': '杜甫', 'images': []}, 'usage': {'total_tokens': 152}}
+2026-03-27 15:20:50,047 - routes.poem_routes - INFO - 请求: GET /api/poems/by_image
+2026-03-27 15:20:50,048 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:20:50,048 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('image', '月')])
+2026-03-27 15:20:50,125 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-27 15:20:50,125 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-27 15:21:37,244 - routes.poem_routes - INFO - 请求: GET /api/poems/by_poet
+2026-03-27 15:21:37,244 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:21:37,245 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('poet', '卞震')])
+2026-03-27 15:21:37,306 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-27 15:21:37,306 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-27 15:21:51,295 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-27 15:21:51,295 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:21:51,315 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-27 15:21:51,316 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-27 15:22:15,045 - routes.ai_routes - INFO - 请求: POST /api/ai/generate
+2026-03-27 15:22:15,045 - routes.ai_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:22:15,046 - routes.ai_routes - INFO - 请求体: {'poet': '李白', 'theme': '秋思', 'form': '七言绝句', 'keywords': ['月']}
+2026-03-27 15:22:16,729 - routes.ai_routes - INFO - 响应状态码: 200
+2026-03-27 15:22:16,729 - routes.ai_routes - INFO - 响应体: {'success': True, 'poem': '秋风起兮云飞扬，\n月照长江水波光。\n独坐思君心不改，\n银钩空挂夜初长。', 'style_reference': {'poet': '李白', 'images': []}, 'usage': {'total_tokens': 210}}
+2026-03-27 15:23:11,990 - routes.ai_routes - INFO - 请求: POST /api/ai/complete
+2026-03-27 15:23:11,990 - routes.ai_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:23:11,991 - routes.ai_routes - INFO - 请求体: {'first_line': '床前明月光', 'poet': '李白', 'lines': 2}
+2026-03-27 15:23:14,037 - routes.ai_routes - INFO - 响应状态码: 200
+2026-03-27 15:23:14,037 - routes.ai_routes - INFO - 响应体: {'success': True, 'first_line': '床前明月光', 'continuation': '疑是地上霜\n举头望明月', 'style': '李白', 'usage': {'total_tokens': 111}}
+2026-03-27 15:24:58,911 - routes.feedback_routes - INFO - 请求: GET /api/feedback/stats
+2026-03-27 15:24:58,911 - routes.feedback_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:24:58,969 - routes.feedback_routes - INFO - 响应状态码: 200
+2026-03-27 15:24:58,970 - routes.feedback_routes - INFO - 响应体: {'total': 1, 'avg_rating': 4.0, 'bug_count': 0, 'suggestion_count': 0, 'praise_count': 0}
+2026-03-27 15:25:00,456 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-27 15:25:00,457 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:25:00,474 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-27 15:25:00,474 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-27 15:25:02,692 - routes.ai_routes - INFO - 请求: POST /api/ai/analyze/style
+2026-03-27 15:25:02,692 - routes.ai_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:25:02,692 - routes.ai_routes - INFO - 请求体: {'poem': '床前明月光，疑是地上霜。举头望明月，低头思故乡。', 'poet': '李白'}
+2026-03-27 15:25:02,702 - routes.ai_routes - INFO - 响应状态码: 200
+2026-03-27 15:25:02,703 - routes.ai_routes - INFO - 响应体: {'style': {'bert': {'style': '未知', 'confidence': 0.0}, 'basic': {'style': '豪放', 'confidence': 0.9}}, 'meter': {'form': '其他', 'line_count': 1, 'valid': True, 'suggestions': [], 'rhyme': {'pattern': '无明显押韵', 'last_chars': ['。']}}, 'features': {'line_count': 1, 'char_count': 24, 'avg_line_length': 24.0, 'images': ['月', '霜'], 'figures': []}}
+2026-03-27 15:25:26,094 - routes.poem_routes - INFO - 请求: GET /api/poems/search
+2026-03-27 15:25:26,096 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:25:26,096 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('keyword', '李')])
+2026-03-27 15:25:26,114 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-27 15:25:26,114 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-27 15:25:28,461 - routes.ai_routes - INFO - 请求: POST /api/ai/analyze/style
+2026-03-27 15:25:28,461 - routes.ai_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:25:28,462 - routes.ai_routes - INFO - 请求体: {'poem': '社翁今日沒心情，爲乞治聾酒一瓶。惱亂玉堂將欲徧，依稀巡到第三廳。', 'poet': '李濤'}
+2026-03-27 15:25:28,464 - routes.ai_routes - INFO - 响应状态码: 200
+2026-03-27 15:25:28,464 - routes.ai_routes - INFO - 响应体: {'style': {'bert': {'style': '未知', 'confidence': 0.0}, 'basic': {'style': '豪放', 'confidence': 0.7}}, 'meter': {'form': '其他', 'line_count': 1, 'valid': True, 'suggestions': [], 'rhyme': {'pattern': '无明显押韵', 'last_chars': ['。']}}, 'features': {'line_count': 1, 'char_count': 32, 'avg_line_length': 32.0, 'images': ['日'], 'figures': []}}
+2026-03-27 15:25:37,488 - routes.portfolio_routes - INFO - 请求: GET /api/portfolios/default_user
+2026-03-27 15:25:37,489 - routes.portfolio_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:25:37,532 - routes.portfolio_routes - INFO - 响应状态码: 200
+2026-03-27 15:25:37,532 - routes.portfolio_routes - INFO - 响应类型: <class 'list'>
+2026-03-27 15:25:45,899 - routes.portfolio_routes - INFO - 请求: POST /api/portfolio
+2026-03-27 15:25:45,900 - routes.portfolio_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:25:45,900 - routes.portfolio_routes - INFO - 请求体: {'title': '1', 'description': '1', 'user_id': 'default_user'}
+2026-03-27 15:25:46,209 - routes.portfolio_routes - INFO - 响应状态码: 200
+2026-03-27 15:25:46,210 - routes.portfolio_routes - INFO - 响应体: {'success': True, 'portfolio_id': 'portfolio_1774596345.901093_-4426341727613193951'}
+2026-03-27 15:25:46,215 - routes.portfolio_routes - INFO - 请求: GET /api/portfolios/default_user
+2026-03-27 15:25:46,216 - routes.portfolio_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:25:46,219 - routes.portfolio_routes - INFO - 响应状态码: 200
+2026-03-27 15:25:46,220 - routes.portfolio_routes - INFO - 响应类型: <class 'list'>
+2026-03-27 15:25:49,932 - routes.feedback_routes - INFO - 请求: GET /api/feedback/stats
+2026-03-27 15:25:49,933 - routes.feedback_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:25:49,939 - routes.feedback_routes - INFO - 响应状态码: 200
+2026-03-27 15:25:49,939 - routes.feedback_routes - INFO - 响应体: {'total': 1, 'avg_rating': 4.0, 'bug_count': 0, 'suggestion_count': 0, 'praise_count': 0}
+2026-03-27 15:25:53,209 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-27 15:25:53,210 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:25:53,229 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-27 15:25:53,229 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-27 15:27:06,972 - routes.portfolio_routes - INFO - 请求: GET /api/portfolios/default_user
+2026-03-27 15:27:06,973 - routes.portfolio_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:27:06,977 - routes.portfolio_routes - INFO - 响应状态码: 200
+2026-03-27 15:27:06,977 - routes.portfolio_routes - INFO - 响应类型: <class 'list'>
+2026-03-27 15:27:09,713 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-27 15:27:09,713 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:27:09,736 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-27 15:27:09,736 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-27 15:27:11,313 - routes.ai_routes - INFO - 请求: POST /api/ai/analyze/style
+2026-03-27 15:27:11,313 - routes.ai_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-27 15:27:11,313 - routes.ai_routes - INFO - 请求体: {'poem': '日照香炉生紫烟，遥看瀑布挂前川。飞流直下三千尺，疑是银河落九天。', 'poet': '李白'}
+2026-03-27 15:27:11,316 - routes.ai_routes - INFO - 响应状态码: 200
+2026-03-27 15:27:11,316 - routes.ai_routes - INFO - 响应体: {'style': {'bert': {'style': '未知', 'confidence': 0.0}, 'basic': {'style': '豪放', 'confidence': 0.9}}, 'meter': {'form': '其他', 'line_count': 1, 'valid': True, 'suggestions': [], 'rhyme': {'pattern': '无明显押韵', 'last_chars': ['。']}}, 'features': {'line_count': 1, 'char_count': 32, 'avg_line_length': 32.0, 'images': ['日', '河'], 'figures': ['夸张']}}

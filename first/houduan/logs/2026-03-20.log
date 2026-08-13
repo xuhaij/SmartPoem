@@ -1,0 +1,221 @@
+2026-03-20 14:41:00,042 - routes.poem_routes - INFO - 请求: GET /api/poems/random
+2026-03-20 14:41:54,879 - routes.poem_routes - INFO - 请求: GET /api/poems/random
+2026-03-20 14:45:04,783 - routes.poem_routes - INFO - 请求: GET /api/poems/random
+2026-03-20 14:45:08,208 - routes.poem_routes - INFO - 请求: GET /api/poems/by_image
+2026-03-20 14:45:32,721 - routes.poem_routes - INFO - 请求: GET /api/poems/random
+2026-03-20 14:56:15,534 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 14:57:18,270 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 14:57:27,971 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 14:57:29,986 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 14:57:30,536 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 15:24:28,181 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 15:27:29,340 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 15:27:29,341 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 15:27:29,342 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 15:27:29,343 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 15:27:29,343 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 15:27:29,344 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 15:27:29,344 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 15:27:29,345 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 15:28:10,422 - routes.poem_routes - INFO - 请求: GET /api/poems/random
+2026-03-20 15:28:10,423 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 15:28:10,513 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 15:28:10,520 - routes.poem_routes - INFO - 响应体: {'title': '和夏日直秘閣之什', 'author': '李昉', 'content': '靜卧蓬山養道情，百司繁冗盡堪輕。窗前竹撼森疏影，樹杪蟬吟斷續聲。閑蹋綠莎芒作履，旋烹芳茗石爲鐺。料君難戀神仙境，重築沙堤走馬行。', 'images': ['馬', '山']}
+2026-03-20 15:54:28,148 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 15:54:28,149 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 15:54:28,283 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 15:54:28,284 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 15:54:44,465 - routes.poem_routes - INFO - 请求: GET /api/poems/random
+2026-03-20 15:54:44,466 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 15:54:44,473 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 15:54:44,474 - routes.poem_routes - INFO - 响应体: {'title': '自過節辰又逢連假既閉關而不出但欹枕以閑眠交朋頓少見過盃酒又難獨飲若無吟詠何適性情一唱一酬亦足以解端憂而散滯思也吾弟則調高思逸誠爲百勝之師劣兄則年老氣羸甘取數奔之誚恭依來韻更次五章以自喜身無事爲首  其四', 'author': '李昉', 'content': '自喜身無事，門庭草色連。前軒滿床月，後院一林烟。策杖困還歇，枕書慵更眠。稱家隨分過，何用苦忙然。', 'images': ['月']}
+2026-03-20 15:54:53,855 - routes.poem_routes - INFO - 请求: GET /api/poems/random
+2026-03-20 15:54:53,855 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 15:54:53,859 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 15:54:53,860 - routes.poem_routes - INFO - 响应体: {'title': '山居詩  其二八', 'author': '釋延壽', 'content': '急景韶顔不可追，豈堪回首暫思之。浮雲已斷平生望，高節須存往日期。庭樹任猿偷熟果，崖松停鶴惜高枝。輪蹄碌碌何時歇，輾盡紅塵爲阿誰。', 'images': ['雲', '日']}
+2026-03-20 15:55:22,108 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 15:55:22,109 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 15:55:22,126 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 15:55:22,126 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 15:55:30,576 - routes.ai_routes - INFO - 请求: POST /api/ai/analyze/style
+2026-03-20 15:55:30,577 - routes.ai_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 15:55:30,578 - routes.ai_routes - INFO - 请求体: {'poem': '两个黄鹂鸣翠柳，一行白鹭上青天。窗含西岭千秋雪，门泊东吴万里船。', 'poet': '杜甫'}
+2026-03-20 15:55:30,583 - routes.ai_routes - INFO - 响应状态码: 200
+2026-03-20 15:55:30,584 - routes.ai_routes - INFO - 响应体: {'style': {'bert': {'style': '未知', 'confidence': 0.0}, 'basic': {'style': '沉郁', 'confidence': 0.9}}, 'meter': {'form': '其他', 'line_count': 1, 'valid': True, 'suggestions': [], 'rhyme': {'pattern': '无明显押韵', 'last_chars': ['。']}}, 'features': {'line_count': 1, 'char_count': 32, 'avg_line_length': 32.0, 'images': ['雪'], 'figures': ['夸张']}}
+2026-03-20 15:58:43,396 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 15:58:43,397 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 15:58:43,406 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 15:58:43,406 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 15:59:49,750 - routes.poem_routes - INFO - 请求: GET /api/poems/random
+2026-03-20 15:59:49,751 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 15:59:49,754 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 15:59:49,755 - routes.poem_routes - INFO - 响应体: {'title': '經方干舊居', 'author': '釋乾康', 'content': '鏡湖中有月，處士後無人。荻笋抽高節，鱸魚躍老鱗。', 'images': ['月']}
+2026-03-20 16:00:50,827 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 16:00:50,827 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 16:00:50,835 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 16:00:50,835 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 16:04:57,101 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 16:04:57,102 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 16:04:57,113 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 16:04:57,115 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 16:23:32,959 - routes.poem_routes - INFO - 请求: GET /api/poems/by_poet
+2026-03-20 16:23:32,960 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 16:23:32,961 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('poet', '李')])
+2026-03-20 16:23:32,965 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 16:23:32,966 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 16:23:33,646 - routes.poem_routes - INFO - 请求: GET /api/poems/by_poet
+2026-03-20 16:23:33,647 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 16:23:33,648 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('poet', '李')])
+2026-03-20 16:23:33,650 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 16:23:33,651 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 16:23:35,576 - routes.poem_routes - INFO - 请求: GET /api/poems/by_poet
+2026-03-20 16:23:35,577 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 16:23:35,578 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('poet', '李')])
+2026-03-20 16:23:35,581 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 16:23:35,581 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 16:23:38,753 - routes.poem_routes - INFO - 请求: GET /api/poems/by_image
+2026-03-20 16:23:38,754 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 16:23:38,755 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('image', '月')])
+2026-03-20 16:23:38,855 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 16:23:38,856 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 16:23:41,520 - routes.poem_routes - INFO - 请求: GET /api/poems/random
+2026-03-20 16:23:41,520 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 16:23:41,525 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 16:23:41,525 - routes.poem_routes - INFO - 响应体: {'title': '句', 'author': '陶彝', 'content': '生凉好喚雞蘇佛，回味宜稱橄欖仙。', 'images': []}
+2026-03-20 16:23:43,786 - routes.poem_routes - INFO - 请求: GET /api/poems/random
+2026-03-20 16:23:43,787 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 16:23:43,790 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 16:23:43,791 - routes.poem_routes - INFO - 响应体: {'title': '奉和御製上元燈', 'author': '徐鉉', 'content': '幔亭高敞九門前，銀箭遲遲夜漏遷。明月靜添華燭影，和風時度御爐烟。朱輪繡轂車聲接，玉勒金羈馬首駢。一曲雲謠飛聖藻，萬方歌詠仰堯天。', 'images': ['馬', '風', '月', '雲']}
+2026-03-20 16:42:58,362 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 16:42:58,363 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 16:43:00,407 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 16:43:00,408 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 16:43:01,772 - routes.ai_routes - INFO - 请求: POST /api/ai/analyze/style
+2026-03-20 16:43:01,773 - routes.ai_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 16:43:01,774 - routes.ai_routes - INFO - 请求体: {'poem': '床前明月光，疑是地上霜。举头望明月，低头思故乡。', 'poet': '李白'}
+2026-03-20 16:43:01,777 - routes.ai_routes - INFO - 响应状态码: 200
+2026-03-20 16:43:01,778 - routes.ai_routes - INFO - 响应体: {'style': {'bert': {'style': '未知', 'confidence': 0.0}, 'basic': {'style': '豪放', 'confidence': 0.9}}, 'meter': {'form': '其他', 'line_count': 1, 'valid': True, 'suggestions': [], 'rhyme': {'pattern': '无明显押韵', 'last_chars': ['。']}}, 'features': {'line_count': 1, 'char_count': 24, 'avg_line_length': 24.0, 'images': ['月', '霜'], 'figures': []}}
+2026-03-20 16:43:16,342 - routes.poem_routes - INFO - 请求: GET /api/poems/search
+2026-03-20 16:43:16,343 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 16:43:16,343 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('keyword', '李')])
+2026-03-20 16:43:16,488 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 16:43:16,488 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 16:43:18,770 - routes.ai_routes - INFO - 请求: POST /api/ai/analyze/style
+2026-03-20 16:43:18,771 - routes.ai_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 16:43:18,771 - routes.ai_routes - INFO - 请求体: {'poem': '從來未面李先生，借我西窗卧月明。二十三家同願識，素騾何日暫還城。', 'poet': '徐鉉'}
+2026-03-20 16:43:18,774 - routes.ai_routes - INFO - 响应状态码: 200
+2026-03-20 16:43:18,775 - routes.ai_routes - INFO - 响应体: {'style': {'bert': {'style': '未知', 'confidence': 0.0}, 'basic': {'style': '婉约', 'confidence': 0.7}}, 'meter': {'form': '其他', 'line_count': 1, 'valid': True, 'suggestions': [], 'rhyme': {'pattern': '无明显押韵', 'last_chars': ['。']}}, 'features': {'line_count': 1, 'char_count': 32, 'avg_line_length': 32.0, 'images': ['月', '日'], 'figures': []}}
+2026-03-20 16:45:38,610 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 16:45:38,611 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 16:45:38,623 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 16:45:38,624 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 16:47:05,266 - routes.ai_routes - INFO - 请求: POST /api/ai/analyze/style
+2026-03-20 16:47:05,267 - routes.ai_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 16:47:05,267 - routes.ai_routes - INFO - 请求体: {'poem': '两个黄鹂鸣翠柳，一行白鹭上青天。窗含西岭千秋雪，门泊东吴万里船。', 'poet': '杜甫'}
+2026-03-20 16:47:05,270 - routes.ai_routes - INFO - 响应状态码: 200
+2026-03-20 16:47:05,270 - routes.ai_routes - INFO - 响应体: {'style': {'bert': {'style': '未知', 'confidence': 0.0}, 'basic': {'style': '沉郁', 'confidence': 0.9}}, 'meter': {'form': '其他', 'line_count': 1, 'valid': True, 'suggestions': [], 'rhyme': {'pattern': '无明显押韵', 'last_chars': ['。']}}, 'features': {'line_count': 1, 'char_count': 32, 'avg_line_length': 32.0, 'images': ['雪'], 'figures': ['夸张']}}
+2026-03-20 17:02:56,262 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 17:02:56,263 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 17:02:56,273 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 17:02:56,273 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 17:03:14,856 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 17:03:14,856 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 17:03:14,867 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 17:03:14,867 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 17:20:20,298 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 17:20:20,299 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 17:20:20,307 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 17:20:20,308 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 17:20:24,690 - routes.feedback_routes - INFO - 请求: GET /api/feedback/stats
+2026-03-20 17:20:24,691 - routes.feedback_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 17:20:24,765 - routes.feedback_routes - INFO - 响应状态码: 200
+2026-03-20 17:20:24,766 - routes.feedback_routes - INFO - 响应体: {'total': 0, 'avg_rating': 0, 'bug_count': 0, 'suggestion_count': 0, 'praise_count': 0}
+2026-03-20 17:20:36,423 - routes.feedback_routes - INFO - 请求: POST /api/feedback
+2026-03-20 17:20:36,423 - routes.feedback_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 17:20:36,424 - routes.feedback_routes - INFO - 请求体: {'type': 'general', 'content': '好', 'rating': 4, 'contact': '', 'poem_title': ''}
+2026-03-20 17:20:36,743 - routes.feedback_routes - INFO - 响应状态码: 200
+2026-03-20 17:20:36,744 - routes.feedback_routes - INFO - 响应体: {'success': True, 'feedback_id': 'feedback_1773998436.424915_1222504242957476359'}
+2026-03-20 17:20:36,750 - routes.feedback_routes - INFO - 请求: GET /api/feedback/stats
+2026-03-20 17:20:36,751 - routes.feedback_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 17:20:36,775 - routes.feedback_routes - INFO - 响应状态码: 200
+2026-03-20 17:20:36,776 - routes.feedback_routes - INFO - 响应体: {'total': 1, 'avg_rating': 4.0, 'bug_count': 0, 'suggestion_count': 0, 'praise_count': 0}
+2026-03-20 17:20:41,613 - routes.portfolio_routes - INFO - 请求: GET /api/portfolios/default_user
+2026-03-20 17:20:41,614 - routes.portfolio_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 17:20:41,649 - routes.portfolio_routes - INFO - 响应状态码: 200
+2026-03-20 17:20:41,650 - routes.portfolio_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 17:20:48,124 - routes.portfolio_routes - INFO - 请求: POST /api/portfolio
+2026-03-20 17:20:48,125 - routes.portfolio_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 17:20:48,125 - routes.portfolio_routes - INFO - 请求体: {'title': '1', 'description': '123', 'user_id': 'default_user'}
+2026-03-20 17:20:48,150 - routes.portfolio_routes - INFO - 响应状态码: 200
+2026-03-20 17:20:48,151 - routes.portfolio_routes - INFO - 响应体: {'success': True, 'portfolio_id': 'portfolio_1773998448.126519_-59737868546954622'}
+2026-03-20 17:20:48,389 - routes.portfolio_routes - INFO - 请求: GET /api/portfolios/default_user
+2026-03-20 17:20:48,390 - routes.portfolio_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 17:20:48,411 - routes.portfolio_routes - INFO - 响应状态码: 200
+2026-03-20 17:20:48,411 - routes.portfolio_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 17:41:56,461 - routes.portfolio_routes - INFO - 请求: GET /api/portfolios/default_user
+2026-03-20 17:41:56,462 - routes.portfolio_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 17:41:56,465 - routes.portfolio_routes - INFO - 响应状态码: 200
+2026-03-20 17:41:56,466 - routes.portfolio_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 17:41:58,099 - routes.feedback_routes - INFO - 请求: GET /api/feedback/stats
+2026-03-20 17:41:58,100 - routes.feedback_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 17:41:58,104 - routes.feedback_routes - INFO - 响应状态码: 200
+2026-03-20 17:41:58,105 - routes.feedback_routes - INFO - 响应体: {'total': 1, 'avg_rating': 4.0, 'bug_count': 0, 'suggestion_count': 0, 'praise_count': 0}
+2026-03-20 18:01:48,381 - routes.feedback_routes - INFO - 请求: GET /api/feedback/stats
+2026-03-20 18:01:48,383 - routes.feedback_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 18:01:48,388 - routes.feedback_routes - INFO - 响应状态码: 200
+2026-03-20 18:01:48,389 - routes.feedback_routes - INFO - 响应体: {'total': 1, 'avg_rating': 4.0, 'bug_count': 0, 'suggestion_count': 0, 'praise_count': 0}
+2026-03-20 18:01:50,171 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 18:01:50,173 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 18:01:50,185 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 18:01:50,186 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 18:35:45,850 - routes.portfolio_routes - INFO - 请求: GET /api/portfolios/default_user
+2026-03-20 18:35:45,852 - routes.portfolio_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 18:35:45,855 - routes.portfolio_routes - INFO - 响应状态码: 200
+2026-03-20 18:35:45,855 - routes.portfolio_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 18:35:48,477 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 18:35:48,479 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 18:35:48,489 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 18:35:48,490 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 19:27:10,184 - routes.poem_routes - INFO - 请求: GET /api/poems/by_poet
+2026-03-20 19:27:10,185 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 19:27:10,187 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('poet', '查元方')])
+2026-03-20 19:27:10,193 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 19:27:10,194 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 19:27:17,013 - routes.poem_routes - INFO - 请求: GET /api/poems/all
+2026-03-20 19:27:17,014 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 19:27:17,231 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 19:27:17,232 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 19:27:51,233 - routes.feedback_routes - INFO - 请求: GET /api/feedback/stats
+2026-03-20 19:27:51,233 - routes.feedback_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 19:27:51,236 - routes.feedback_routes - INFO - 响应状态码: 200
+2026-03-20 19:27:51,237 - routes.feedback_routes - INFO - 响应体: {'total': 1, 'avg_rating': 4.0, 'bug_count': 0, 'suggestion_count': 0, 'praise_count': 0}
+2026-03-20 19:27:52,473 - routes.portfolio_routes - INFO - 请求: GET /api/portfolios/default_user
+2026-03-20 19:27:52,474 - routes.portfolio_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 19:27:52,478 - routes.portfolio_routes - INFO - 响应状态码: 200
+2026-03-20 19:27:52,478 - routes.portfolio_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 19:27:54,306 - routes.feedback_routes - INFO - 请求: GET /api/feedback/stats
+2026-03-20 19:27:54,306 - routes.feedback_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 19:27:54,308 - routes.feedback_routes - INFO - 响应状态码: 200
+2026-03-20 19:27:54,309 - routes.feedback_routes - INFO - 响应体: {'total': 1, 'avg_rating': 4.0, 'bug_count': 0, 'suggestion_count': 0, 'praise_count': 0}
+2026-03-20 19:27:57,533 - routes.portfolio_routes - INFO - 请求: GET /api/portfolios/default_user
+2026-03-20 19:27:57,534 - routes.portfolio_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 19:27:57,536 - routes.portfolio_routes - INFO - 响应状态码: 200
+2026-03-20 19:27:57,537 - routes.portfolio_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 19:28:00,724 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-03-20 19:28:00,725 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 19:28:00,733 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 19:28:00,734 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 19:28:03,870 - routes.poem_routes - INFO - 请求: GET /api/poems/by_poet
+2026-03-20 19:28:03,871 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 19:28:03,872 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('poet', '竇儀')])
+2026-03-20 19:28:03,875 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 19:28:03,876 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 19:28:11,195 - routes.poem_routes - INFO - 请求: GET /api/poems/by_poet
+2026-03-20 19:28:11,196 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 19:28:11,197 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('poet', '李昉')])
+2026-03-20 19:28:11,204 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 19:28:11,204 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-03-20 19:28:24,471 - routes.poem_routes - INFO - 请求: GET /api/poems/all
+2026-03-20 19:28:24,472 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-03-20 19:28:24,598 - routes.poem_routes - INFO - 响应状态码: 200
+2026-03-20 19:28:24,599 - routes.poem_routes - INFO - 响应类型: <class 'list'>

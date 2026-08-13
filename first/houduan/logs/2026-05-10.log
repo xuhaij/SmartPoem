@@ -1,0 +1,68 @@
+2026-05-10 14:14:12,439 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-05-10 14:14:12,440 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-10 14:14:13,092 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-10 14:14:13,106 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-05-10 14:14:16,106 - routes.ai_routes - INFO - 请求: POST /api/ai/analyze/style
+2026-05-10 14:14:16,109 - routes.ai_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-10 14:14:16,110 - routes.ai_routes - INFO - 请求体: {'poem': '国破山河在，城春草木深。感时花溅泪，恨别鸟惊心。', 'poet': '杜甫'}
+2026-05-10 14:14:16,116 - routes.ai_routes - INFO - 响应状态码: 200
+2026-05-10 14:14:16,117 - routes.ai_routes - INFO - 响应体: {'style': {'bert': {'style': '未知', 'confidence': 0.0}, 'basic': {'style': '沉郁', 'confidence': 0.9}}, 'meter': {'form': '其他', 'line_count': 1, 'valid': True, 'suggestions': [], 'rhyme': {'pattern': '无明显押韵', 'last_chars': ['。']}}, 'features': {'line_count': 1, 'char_count': 24, 'avg_line_length': 24.0, 'images': ['山', '花', '鸟', '河', '草'], 'figures': []}}
+2026-05-10 14:14:31,913 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-05-10 14:14:31,914 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-10 14:14:31,959 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-10 14:14:31,959 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-05-10 14:14:59,196 - routes.ai_routes - INFO - 请求: POST /api/ai/generate
+2026-05-10 14:14:59,196 - routes.ai_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-10 14:14:59,197 - routes.ai_routes - INFO - 请求体: {'poet': '李白', 'theme': '山水', 'form': '七言绝句', 'keywords': ['月']}
+2026-05-10 14:15:02,014 - routes.ai_routes - INFO - 响应状态码: 200
+2026-05-10 14:15:02,014 - routes.ai_routes - INFO - 响应体: {'success': True, 'poem': '青山隐隐水悠悠，\n皎月悬空照九州。\n银钩挂壁思无限，\n别后相逢梦一舟。', 'style_reference': {'poet': '李白', 'images': []}, 'usage': {'total_tokens': 206}}
+2026-05-10 14:20:08,054 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-05-10 14:20:08,055 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-10 14:20:08,087 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-10 14:20:08,088 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-05-10 14:20:09,656 - routes.ai_routes - INFO - 请求: POST /api/ai/analyze/style
+2026-05-10 14:20:09,656 - routes.ai_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-10 14:20:09,657 - routes.ai_routes - INFO - 请求体: {'poem': '床前明月光，疑是地上霜。举头望明月，低头思故乡。', 'poet': '李白'}
+2026-05-10 14:20:09,659 - routes.ai_routes - INFO - 响应状态码: 200
+2026-05-10 14:20:09,660 - routes.ai_routes - INFO - 响应体: {'style': {'bert': {'style': '未知', 'confidence': 0.0}, 'basic': {'style': '豪放', 'confidence': 0.9}}, 'meter': {'form': '其他', 'line_count': 1, 'valid': True, 'suggestions': [], 'rhyme': {'pattern': '无明显押韵', 'last_chars': ['。']}}, 'features': {'line_count': 1, 'char_count': 24, 'avg_line_length': 24.0, 'images': ['月', '霜'], 'figures': []}}
+2026-05-10 14:28:38,180 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-05-10 14:28:38,181 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-10 14:28:38,216 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-10 14:28:38,217 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-05-10 14:35:56,955 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-05-10 14:35:56,956 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-10 14:35:56,991 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-10 14:35:56,992 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-05-10 14:39:33,338 - routes.ai_routes - INFO - 请求: POST /api/ai/analyze/style
+2026-05-10 14:39:33,339 - routes.ai_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-10 14:39:33,340 - routes.ai_routes - INFO - 请求体: {'poem': '空山新雨后，天气晚来秋。明月松间照，清泉石上流。', 'poet': '王维'}
+2026-05-10 14:39:33,348 - routes.ai_routes - INFO - 响应状态码: 200
+2026-05-10 14:39:33,349 - routes.ai_routes - INFO - 响应体: {'style': {'bert': {'style': '未知', 'confidence': 0.0}, 'basic': {'style': '清新淡远', 'confidence': 0.85, 'description': '诗中有画，画中有诗，禅意盎然，意境空灵'}}, 'meter': {'form': '其他', 'line_count': 1, 'valid': True, 'suggestions': [], 'rhyme': {'pattern': '无明显押韵', 'last_chars': ['。']}}, 'features': {'line_count': 1, 'char_count': 24, 'avg_line_length': 24.0, 'images': ['月', '山', '雨'], 'figures': []}, 'emotion': {'dominant_emotions': [{'emotion': '闲适', 'score': 1, 'percentage': 100.0}, {'emotion': '喜悦', 'score': 0, 'percentage': 0.0}, {'emotion': '悲伤', 'score': 0, 'percentage': 0.0}], 'distribution': {'喜悦': {'score': 0, 'percentage': 0.0}, '悲伤': {'score': 0, 'percentage': 0.0}, '思念': {'score': 0, 'percentage': 0.0}, '豪放': {'score': 0, 'percentage': 0.0}, '婉约': {'score': 0, 'percentage': 0.0}, '闲适': {'score': 1, 'percentage': 100.0}, '激昂': {'score': 0, 'percentage': 0.0}, '忧郁': {'score': 0, 'percentage': 0.0}}, 'details': {'闲适': [{'word': '清', 'line': 1, 'context': '空山新雨后，天气晚来秋。明月松间照，清泉石上流。'}]}, 'description': '诗中流露出闲适恬淡的情怀，表现出诗人超然物外的心境。诗人通过闲适词如「清」等字词，生动地传达了内心深处的情感波动。', 'progression': None, 'intensity': {'level': '轻微', 'score': 1, 'description': '情感表达较为含蓄克制'}, 'complexity': {'level': '简单', 'count': 1, 'description': '情感表达相对简单直接'}}, 'imagery': {'total_count': 3, 'images': {'月': {'count': 1, 'emotions': ['思念', '孤独', '清冷'], 'contexts': ['空山新雨后，天气晚来秋。明月松间照，清泉石上流。']}, '雨': {'count': 1, 'emotions': ['悲伤', '愁绪', '凄凉'], 'contexts': ['空山新雨后，天气晚来秋。明月松间照，清泉石上流。']}, '山': {'count': 1, 'emotions': ['稳重', '永恒', '豪迈'], 'contexts': ['空山新雨后，天气晚来秋。明月松间照，清泉石上流。']}}, 'categories': {'自然': {'月': {'count': 1, 'emotions': ['思念', '孤独', '清冷'], 'contexts': ['空山新雨后，天气晚来秋。明月松间照，清泉石上流。']}, '雨': {'count': 1, 'emotions': ['悲伤', '愁绪', '凄凉'], 'contexts': ['空山新雨后，天气晚来秋。明月松间照，清泉石上流。']}, '山': {'count': 1, 'emotions': ['稳重', '永恒', '豪迈'], 'contexts': ['空山新雨后，天气晚来秋。明月松间照，清泉石上流。']}}, '植物': {}, '动物': {}, '器物': {}}, 'dominant_category': '自然'}, 'rhetoric': {'total_count': 0, 'figures': [], 'dominant_figure': None}}
+2026-05-10 14:54:41,693 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-05-10 14:54:41,694 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-10 14:54:41,730 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-10 14:54:41,731 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-05-10 14:54:47,999 - routes.ai_routes - INFO - 请求: POST /api/ai/analyze/style
+2026-05-10 14:54:48,000 - routes.ai_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-10 14:54:48,001 - routes.ai_routes - INFO - 请求体: {'poem': '床前明月光，疑是地上霜。举头望明月，低头思故乡。', 'poet': '李白'}
+2026-05-10 14:54:48,008 - routes.ai_routes - INFO - 响应状态码: 200
+2026-05-10 14:54:48,008 - routes.ai_routes - INFO - 响应体: {'style': {'bert': {'style': '未知', 'confidence': 0.0}, 'basic': {'style': '豪放飘逸', 'confidence': 0.9, 'description': '想象丰富，意境奇妙，语言轻快，气势奔放'}}, 'meter': {'form': '其他', 'line_count': 1, 'valid': True, 'suggestions': [], 'rhyme': {'pattern': '无明显押韵', 'last_chars': ['。']}}, 'features': {'line_count': 1, 'char_count': 24, 'avg_line_length': 24.0, 'images': ['月', '霜'], 'figures': []}, 'emotion': {'dominant_emotions': [{'emotion': '思念', 'score': 2, 'percentage': 100.0}, {'emotion': '喜悦', 'score': 0, 'percentage': 0.0}, {'emotion': '悲伤', 'score': 0, 'percentage': 0.0}], 'distribution': {'喜悦': {'score': 0, 'percentage': 0.0}, '悲伤': {'score': 0, 'percentage': 0.0}, '思念': {'score': 2, 'percentage': 100.0}, '豪放': {'score': 0, 'percentage': 0.0}, '婉约': {'score': 0, 'percentage': 0.0}, '闲适': {'score': 0, 'percentage': 0.0}, '激昂': {'score': 0, 'percentage': 0.0}, '忧郁': {'score': 0, 'percentage': 0.0}}, 'details': {'思念': [{'word': '思', 'line': 1, 'context': '床前明月光，疑是地上霜。举头望明月，低头思故乡。'}, {'word': '望', 'line': 1, 'context': '床前明月光，疑是地上霜。举头望明月，低头思故乡。'}]}, 'description': '诗歌表达了深切的思念之情，流露出对远方亲友或故乡的深深眷恋。诗人通过思念词如「思」, 「望」等字词，生动地传达了内心深处的情感波动。', 'progression': None, 'intensity': {'level': '轻微', 'score': 2, 'description': '情感表达较为含蓄克制'}, 'complexity': {'level': '简单', 'count': 1, 'description': '情感表达相对简单直接'}}, 'imagery': {'total_count': 1, 'images': {'月': {'count': 2, 'emotions': ['思念', '孤独', '清冷'], 'contexts': ['床前明月光，疑是地上霜。举头望明月，低头思故乡。']}}, 'categories': {'自然': {'月': {'count': 2, 'emotions': ['思念', '孤独', '清冷'], 'contexts': ['床前明月光，疑是地上霜。举头望明月，低头思故乡。']}}, '植物': {}, '动物': {}, '器物': {}}, 'dominant_category': '自然'}, 'rhetoric': {'total_count': 0, 'figures': [], 'dominant_figure': None}}
+2026-05-10 14:55:10,502 - routes.poem_routes - INFO - 请求: GET /api/poems/by_image
+2026-05-10 14:55:10,503 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-10 14:55:10,504 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('image', '月')])
+2026-05-10 14:55:10,791 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-10 14:55:10,792 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-05-10 14:55:30,145 - routes.portfolio_routes - INFO - 请求: GET /api/portfolios/default_user
+2026-05-10 14:55:30,146 - routes.portfolio_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-10 14:55:30,241 - routes.portfolio_routes - INFO - 响应状态码: 200
+2026-05-10 14:55:30,243 - routes.portfolio_routes - INFO - 响应类型: <class 'list'>
+2026-05-10 14:55:33,744 - routes.poem_routes - INFO - 请求: GET /api/poems/by_poet
+2026-05-10 14:55:33,746 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-10 14:55:33,746 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('poet', '曹翰')])
+2026-05-10 14:55:33,757 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-10 14:55:33,758 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-05-10 14:55:34,944 - routes.poem_routes - INFO - 请求: GET /api/poems/by_poet
+2026-05-10 14:55:34,945 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-10 14:55:34,946 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('poet', '曹衍')])
+2026-05-10 14:55:34,953 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-10 14:55:34,953 - routes.poem_routes - INFO - 响应类型: <class 'list'>

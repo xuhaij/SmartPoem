@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(D:/bishe/first/.venv/Scripts/python.exe app.py)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(npm run *)",
+      "Bash(nohup bash -c \"npm run serve 2>&1\")",
+      "Bash(python -c \"from services.poem_service import PoemService; p = PoemService\\(\\); print\\('PoemService OK'\\)\")",
+      "Bash(python *)",
+      "Bash(curl -s \"http://localhost:5000/api/poems/by_tag?type=image&value=%E6%9C%88\")",
+      "Bash(curl -s \"http://localhost:5000/api/test\")"
+    ]
+  }
+}

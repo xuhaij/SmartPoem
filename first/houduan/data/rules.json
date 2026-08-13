@@ -1,0 +1,77 @@
+{
+  "五言绝句": {
+    "name": "五言绝句",
+    "lines": 4,
+    "chars_per_line": 5,
+    "patterns": [
+      "仄仄平平仄",
+      "平平仄仄平",
+      "平平平仄仄",
+      "仄仄仄平平"
+    ],
+    "rhyme_positions": [2, 4],
+    "antithesis_required": false,
+    "description": "五言绝句有四句，每句五字。首句可押韵可不押韵，二、四句必须押韵。"
+  },
+  "七言绝句": {
+    "name": "七言绝句",
+    "lines": 4,
+    "chars_per_line": 7,
+    "patterns": [
+      "平平仄仄平平仄",
+      "仄仄平平仄仄平",
+      "仄仄平平平仄仄",
+      "平平仄仄仄平平"
+    ],
+    "rhyme_positions": [2, 4],
+    "antithesis_required": false,
+    "description": "七言绝句有四句，每句七字。首句可押韵可不押韵，二、四句必须押韵。"
+  },
+  "五言律诗": {
+    "name": "五言律诗",
+    "lines": 8,
+    "chars_per_line": 5,
+    "patterns": [
+      "仄仄平平仄",
+      "平平仄仄平",
+      "平平平仄仄",
+      "仄仄仄平平",
+      "仄仄平平仄",
+      "平平仄仄平",
+      "平平平仄仄",
+      "仄仄仄平平"
+    ],
+    "rhyme_positions": [2, 4, 6, 8],
+    "antithesis_required": true,
+    "antithesis_positions": [3, 4, 5, 6],
+    "description": "五言律诗有八句，每句五字。二、四、六、八句押韵，中间两联（三四句、五六句）要求对仗。"
+  },
+  "七言律诗": {
+    "name": "七言律诗",
+    "lines": 8,
+    "chars_per_line": 7,
+    "patterns": [
+      "平平仄仄平平仄",
+      "仄仄平平仄仄平",
+      "仄仄平平平仄仄",
+      "平平仄仄仄平平",
+      "平平仄仄平平仄",
+      "仄仄平平仄仄平",
+      "仄仄平平平仄仄",
+      "平平仄仄仄平平"
+    ],
+    "rhyme_positions": [2, 4, 6, 8],
+    "antithesis_required": true,
+    "antithesis_positions": [3, 4, 5, 6],
+    "description": "七言律诗有八句，每句七字。二、四、六、八句押韵，中间两联（三四句、五六句）要求对仗。"
+  },
+  "五言排律": {
+    "name": "五言排律",
+    "lines": 12,
+    "chars_per_line": 5,
+    "patterns": [],
+    "rhyme_positions": [2, 4, 6, 8, 10, 12],
+    "antithesis_required": true,
+    "description": "五言排律是律诗的扩展，除首尾两联外，中间各联均需对仗。"
+  }
+}

@@ -1,0 +1,19 @@
+2026-05-12 21:30:31,083 - routes.ai_routes - INFO - 请求: POST /api/ai/generate
+2026-05-12 21:30:31,083 - routes.ai_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-12 21:30:31,084 - routes.ai_routes - INFO - 请求体: {'poet': '李白', 'theme': '秋思', 'form': '五言绝句', 'keywords': ['酒']}
+2026-05-12 21:30:34,300 - routes.ai_routes - INFO - 响应状态码: 200
+2026-05-12 21:30:34,300 - routes.ai_routes - INFO - 响应体: {'success': True, 'poem': '秋风起江楼，\n独酌思悠悠。\n落叶归根意，\n何堪醉里愁。', 'style_reference': {'poet': '李白', 'images': []}, 'usage': {'total_tokens': 202}}
+2026-05-12 21:31:16,053 - routes.poem_routes - INFO - 请求: GET /api/poems/by_image
+2026-05-12 21:31:16,053 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-12 21:31:16,053 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('image', '月')])
+2026-05-12 21:31:16,293 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-12 21:31:16,294 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-05-12 21:47:39,820 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-05-12 21:47:39,821 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-12 21:47:40,021 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-12 21:47:40,022 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-05-12 21:47:42,283 - routes.ai_routes - INFO - 请求: POST /api/ai/analyze/style
+2026-05-12 21:47:42,284 - routes.ai_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-12 21:47:42,284 - routes.ai_routes - INFO - 请求体: {'poem': '日照香炉生紫烟，遥看瀑布挂前川。飞流直下三千尺，疑是银河落九天。', 'poet': '李白'}
+2026-05-12 21:47:42,289 - routes.ai_routes - INFO - 响应状态码: 200
+2026-05-12 21:47:42,290 - routes.ai_routes - INFO - 响应体: {'style': {'bert': {'style': '未知', 'confidence': 0.0}, 'basic': {'style': '豪放飘逸', 'confidence': 0.9, 'description': '想象丰富，意境奇妙，语言轻快，气势奔放'}}, 'meter': {'form': '其他', 'line_count': 1, 'valid': True, 'suggestions': [], 'rhyme': {'pattern': '无明显押韵', 'last_chars': ['。']}}, 'features': {'line_count': 1, 'char_count': 32, 'avg_line_length': 32.0, 'images': ['日', '河'], 'figures': ['夸张']}, 'emotion': {'dominant_emotions': [{'emotion': '思念', 'score': 1, 'percentage': 50.0}, {'emotion': '忧郁', 'score': 1, 'percentage': 50.0}, {'emotion': '喜悦', 'score': 0, 'percentage': 0.0}], 'distribution': {'喜悦': {'score': 0, 'percentage': 0.0}, '悲伤': {'score': 0, 'percentage': 0.0}, '思念': {'score': 1, 'percentage': 50.0}, '豪放': {'score': 0, 'percentage': 0.0}, '婉约': {'score': 0, 'percentage': 0.0}, '闲适': {'score': 0, 'percentage': 0.0}, '激昂': {'score': 0, 'percentage': 0.0}, '忧郁': {'score': 1, 'percentage': 50.0}}, 'details': {'思念': [{'word': '挂', 'line': 1, 'context': '日照香炉生紫烟，遥看瀑布挂前川。飞流直下三千尺，疑是银河落九天。'}], '忧郁': [{'word': '落', 'line': 1, 'context': '日照香炉生紫烟，遥看瀑布挂前川。飞流直下三千尺，疑是银河落九天。'}]}, 'description': '诗歌表达了深切的思念之情，流露出对远方亲友或故乡的深深眷恋，同时夹杂着忧郁的情绪。诗人通过思念词如「挂」、忧郁词如「落」等字词，生动地传达了内心深处的情感波动。', 'progression': None, 'intensity': {'level': '轻微', 'score': 2, 'description': '情感表达较为含蓄克制'}, 'complexity': {'level': '简单', 'count': 2, 'description': '情感表达相对简单直接'}}, 'imagery': {'total_count': 0, 'images': {}, 'categories': {'自然': {}, '植物': {}, '动物': {}, '器物': {}}, 'dominant_category': None}, 'rhetoric': {'total_count': 1, 'figures': [{'type': '夸张', 'count': 1, 'description': '通过夸大或缩小来增强表达效果', 'examples': []}], 'dominant_figure': '夸张'}}

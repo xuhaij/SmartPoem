@@ -1,0 +1,45 @@
+2026-05-29 22:46:18,307 - routes.poem_routes - INFO - 请求: GET /api/poems/by_image
+2026-05-29 22:46:18,308 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-29 22:46:18,309 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('image', '月')])
+2026-05-29 22:46:18,429 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-29 22:46:18,429 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-05-29 22:47:59,239 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-05-29 22:47:59,240 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-29 22:47:59,371 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-29 22:47:59,372 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-05-29 23:03:22,122 - routes.poem_routes - INFO - 请求: GET /api/poems/by_poet
+2026-05-29 23:03:22,123 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-29 23:03:22,123 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('poet', '曹翰')])
+2026-05-29 23:03:22,134 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-29 23:03:22,134 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-05-29 23:06:16,030 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-05-29 23:06:16,030 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-29 23:06:16,063 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-29 23:06:16,063 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-05-29 23:07:41,214 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-05-29 23:07:41,214 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-29 23:07:41,239 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-29 23:07:41,240 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-05-29 23:07:45,819 - routes.poem_routes - INFO - 请求: GET /api/poems/by_poet
+2026-05-29 23:07:45,819 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-29 23:07:45,819 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('poet', '曹衍')])
+2026-05-29 23:07:45,824 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-29 23:07:45,825 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-05-29 23:08:00,660 - routes.portfolio_routes - INFO - 请求: GET /api/portfolios/default_user
+2026-05-29 23:08:00,660 - routes.portfolio_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-29 23:08:00,705 - routes.portfolio_routes - INFO - 响应状态码: 200
+2026-05-29 23:08:00,705 - routes.portfolio_routes - INFO - 响应类型: <class 'list'>
+2026-05-29 23:14:07,873 - routes.poem_routes - INFO - 请求: GET /api/poems/by_image
+2026-05-29 23:14:07,874 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-29 23:14:07,874 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('image', '月')])
+2026-05-29 23:14:07,887 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-29 23:14:07,887 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-05-29 23:17:15,773 - routes.poem_routes - INFO - 请求: GET /api/poems/list
+2026-05-29 23:17:15,773 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-29 23:17:15,798 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-29 23:17:15,799 - routes.poem_routes - INFO - 响应类型: <class 'list'>
+2026-05-29 23:25:48,168 - routes.poem_routes - INFO - 请求: GET /api/poems/by_image
+2026-05-29 23:25:48,169 - routes.poem_routes - INFO - 客户端IP: 127.0.0.1
+2026-05-29 23:25:48,169 - routes.poem_routes - INFO - 查询参数: ImmutableMultiDict([('image', '日')])
+2026-05-29 23:25:48,180 - routes.poem_routes - INFO - 响应状态码: 200
+2026-05-29 23:25:48,181 - routes.poem_routes - INFO - 响应类型: <class 'list'>
